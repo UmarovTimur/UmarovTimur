@@ -21,7 +21,7 @@
 
 ```ts
 const timur = {
-  age:      20,
+  age:      21,
   location: "Tashkent, Uzbekistan 🇺🇿",
   school:   "School 21 (by Sberbank)",
   focus:    ["Frontend", "Fullstack", "Systems"],
